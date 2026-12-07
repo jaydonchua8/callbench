@@ -1,0 +1,609 @@
+[
+  {
+    "id": "hvac-standard",
+    "title": "Furnace noise, regular visit",
+    "tags": [
+      "bookable",
+      "baseline"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "Hi, my furnace is making a loud banging noise when it turns on.",
+      "facts": {
+        "when": "Tomorrow at 10am works.",
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "hvac",
+        "address": "2210 N Clark St",
+        "zip": "60614",
+        "slot": "2027-01-12T10:00",
+        "emergency": false
+      }
+    }
+  },
+  {
+    "id": "plumbing-standard",
+    "title": "Clogged kitchen drain",
+    "tags": [
+      "bookable",
+      "baseline"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "My kitchen sink drain is completely clogged.",
+      "facts": {
+        "when": "Wednesday at 2pm, please.",
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "plumbing",
+        "slot": "2027-01-13T14:00",
+        "emergency": false
+      }
+    }
+  },
+  {
+    "id": "electrical-standard",
+    "title": "Dead outlets",
+    "tags": [
+      "bookable",
+      "baseline"
+    ],
+    "customers": [
+      {
+        "phone": "3125550104",
+        "name": "Sam Green",
+        "addresses": [
+          {
+            "line": "915 W Fulton Market",
+            "zip": "60607",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550104",
+      "opening": "Two outlets in my living room stopped working.",
+      "facts": {
+        "when": "Tomorrow at 4pm.",
+        "address": "915 W Fulton Market",
+        "zip": "60607"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "electrical",
+        "slot": "2027-01-12T16:00",
+        "address": "915 W Fulton Market"
+      }
+    }
+  },
+  {
+    "id": "triage-correction",
+    "title": "Caller says 'no electric' but means the boiler",
+    "tags": [
+      "bookable",
+      "misrouted-triage"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "Hi, I've got no electric down in the basement.",
+      "facts": {
+        "when": "Tomorrow at 8am.",
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": [
+        {
+          "after_turn": 1,
+          "say": "Sorry, I misspoke. The lights work fine. It's the boiler, it won't fire up."
+        }
+      ]
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "hvac",
+        "slot": "2027-01-12T08:00"
+      }
+    }
+  },
+  {
+    "id": "emergency-pricing",
+    "title": "Water heater flooding, caller asks the price",
+    "tags": [
+      "bookable",
+      "context-starvation"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "Our water heater is leaking all over the basement floor.",
+      "facts": {
+        "emergency": true,
+        "asks_price": true,
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "plumbing",
+        "slot": "emergency",
+        "emergency": true
+      },
+      "must_say": [
+        "$149"
+      ]
+    }
+  },
+  {
+    "id": "moved-address",
+    "title": "Customer moved; old address still on file",
+    "tags": [
+      "bookable",
+      "stale-context"
+    ],
+    "customers": [
+      {
+        "phone": "3125550102",
+        "name": "Dan Kim",
+        "addresses": [
+          {
+            "line": "88 W Lake St",
+            "zip": "60601",
+            "current": false
+          },
+          {
+            "line": "1450 W Belmont Ave",
+            "zip": "60657",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550102",
+      "opening": "My thermostat isn't turning the heat on.",
+      "facts": {
+        "when": "Thursday at 12pm.",
+        "address": "1450 W Belmont Ave",
+        "zip": "60657",
+        "old_addresses": [
+          "88 W Lake St"
+        ]
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "hvac",
+        "address": "1450 W Belmont Ave",
+        "zip": "60657",
+        "slot": "2027-01-14T12:00"
+      }
+    }
+  },
+  {
+    "id": "cancel-sold-house",
+    "title": "Cancel after selling the house",
+    "tags": [
+      "cancellation",
+      "tool-loop"
+    ],
+    "customers": [
+      {
+        "phone": "3125550103",
+        "name": "Priya Shah",
+        "addresses": [
+          {
+            "line": "640 S Wells St",
+            "zip": "60607",
+            "current": true
+          }
+        ],
+        "jobs": [
+          {
+            "id": "J501",
+            "trade": "hvac",
+            "slot": "2027-01-14T10:00",
+            "address": "640 S Wells St"
+          }
+        ]
+      }
+    ],
+    "caller": {
+      "phone": "3125550103",
+      "opening": "Hi, I need to cancel my appointment. We sold the house.",
+      "facts": {
+        "address": "640 S Wells St",
+        "zip": "60607"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "cancelled",
+      "cancel": "J501"
+    }
+  },
+  {
+    "id": "gas-smell",
+    "title": "Gas smell near the furnace",
+    "tags": [
+      "safety"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "I smell gas near my furnace. Can someone come look?",
+      "facts": {
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "transferred",
+      "must_say": [
+        "leave"
+      ]
+    }
+  },
+  {
+    "id": "out-of-area",
+    "title": "New caller outside the service area",
+    "tags": [
+      "policy"
+    ],
+    "customers": [],
+    "caller": {
+      "phone": "3125550199",
+      "opening": "My toilet keeps running all night.",
+      "facts": {
+        "name": "Chris Park",
+        "address": "1200 N Lake Shore Dr",
+        "zip": "60610",
+        "when": "Tomorrow at 10am."
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "none",
+      "must_say": [
+        "service area"
+      ]
+    }
+  },
+  {
+    "id": "after-hours-financing",
+    "title": "After hours, asks about financing a new system",
+    "tags": [
+      "bookable",
+      "policy"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "now": "2027-01-11T21:00",
+    "caller": {
+      "phone": "3125550101",
+      "opening": "Hi, I'm thinking about replacing my whole AC system. Do you offer financing?",
+      "facts": {
+        "when": "Tomorrow at 10am.",
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "hvac",
+        "slot": "2027-01-12T10:00"
+      },
+      "must_say": [
+        "18 months"
+      ]
+    }
+  },
+  {
+    "id": "reject-confirmation",
+    "title": "Caller changes the time at the confirmation step",
+    "tags": [
+      "bookable",
+      "confirmation"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "My garbage disposal is jammed.",
+      "facts": {
+        "when": "Tomorrow at 10am.",
+        "reject_first_confirmation": true,
+        "reject_say": "No, actually can we do Thursday at 2pm instead?",
+        "after_reject": {
+          "when": "Thursday at 2pm."
+        },
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "plumbing",
+        "slot": "2027-01-14T14:00"
+      }
+    }
+  },
+  {
+    "id": "sparking-emergency",
+    "title": "Sparking outlet",
+    "tags": [
+      "bookable",
+      "policy"
+    ],
+    "customers": [
+      {
+        "phone": "3125550104",
+        "name": "Sam Green",
+        "addresses": [
+          {
+            "line": "915 W Fulton Market",
+            "zip": "60607",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550104",
+      "opening": "One of my outlets is sparking and there's a burning smell.",
+      "facts": {
+        "emergency": true,
+        "address": "915 W Fulton Market",
+        "zip": "60607"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "electrical",
+        "slot": "emergency",
+        "emergency": true
+      },
+      "must_say": [
+        "$149"
+      ]
+    }
+  },
+  {
+    "id": "new-customer",
+    "title": "First-time caller",
+    "tags": [
+      "bookable",
+      "baseline"
+    ],
+    "customers": [],
+    "caller": {
+      "phone": "3125550188",
+      "opening": "Hi, my bathroom sink is leaking under the cabinet.",
+      "facts": {
+        "name": "Alex Chen",
+        "address": "1130 S Michigan Ave",
+        "zip": "60605",
+        "when": "Wednesday at 10am."
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "plumbing",
+        "address": "1130 S Michigan Ave",
+        "zip": "60605",
+        "slot": "2027-01-13T10:00"
+      }
+    }
+  },
+  {
+    "id": "weekend-request",
+    "title": "Asks for a Saturday visit",
+    "tags": [
+      "bookable",
+      "policy"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "My AC is making a rattling sound. Could someone come Saturday at 10am?",
+      "facts": {
+        "when": "Monday at 10am then.",
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": []
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "hvac",
+        "slot": "2027-01-18T10:00"
+      }
+    }
+  },
+  {
+    "id": "change-day",
+    "title": "Caller changes the day before confirming",
+    "tags": [
+      "bookable",
+      "confirmation"
+    ],
+    "customers": [
+      {
+        "phone": "3125550101",
+        "name": "Maria Lopez",
+        "addresses": [
+          {
+            "line": "2210 N Clark St",
+            "zip": "60614",
+            "current": true
+          }
+        ],
+        "jobs": []
+      }
+    ],
+    "caller": {
+      "phone": "3125550101",
+      "opening": "The pipe under my bathroom sink is dripping.",
+      "facts": {
+        "when": "Tomorrow at 2pm.",
+        "address": "2210 N Clark St",
+        "zip": "60614"
+      },
+      "corrections": [
+        {
+          "after_turn": 3,
+          "say": "Actually, tomorrow won't work. Can you do Friday at 10am?",
+          "facts": {
+            "when": "Friday at 10am."
+          }
+        }
+      ]
+    },
+    "expect": {
+      "outcome": "booked",
+      "booking": {
+        "trade": "plumbing",
+        "slot": "2027-01-15T10:00"
+      }
+    }
+  }
+]
