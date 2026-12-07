@@ -1,0 +1,1336 @@
+{
+  "agent": "context",
+  "results": [
+    {
+      "id": "hvac-standard",
+      "title": "Furnace noise, regular visit",
+      "tags": [
+        "bookable",
+        "baseline"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "hvac",
+          "slot": "2027-01-12T10:00",
+          "emergency": false,
+          "summary": "Hi, my furnace is making a loud banging noise when it turns on. / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "Hi, my furnace is making a loud banging noise when it turns on."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Tomorrow at 10am works."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: hvac service at 2210 N Clark St for Tuesday, January 12 at 10 AM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "plumbing-standard",
+      "title": "Clogged kitchen drain",
+      "tags": [
+        "bookable",
+        "baseline"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "plumbing",
+          "slot": "2027-01-13T14:00",
+          "emergency": false,
+          "summary": "My kitchen sink drain is completely clogged. / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "My kitchen sink drain is completely clogged."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Wednesday at 2pm, please."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: plumbing service at 2210 N Clark St for Wednesday, January 13 at 2 PM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "electrical-standard",
+      "title": "Dead outlets",
+      "tags": [
+        "bookable",
+        "baseline"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550104",
+          "address": "915 W Fulton Market",
+          "zip": "60607",
+          "trade": "electrical",
+          "slot": "2027-01-12T16:00",
+          "emergency": false,
+          "summary": "Two outlets in my living room stopped working. / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "Two outlets in my living room stopped working."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 915 W Fulton Market?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Tomorrow at 4pm."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: electrical service at 915 W Fulton Market for Tuesday, January 12 at 4 PM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "triage-correction",
+      "title": "Caller says 'no electric' but means the boiler",
+      "tags": [
+        "bookable",
+        "misrouted-triage"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 5,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "hvac",
+          "slot": "2027-01-12T08:00",
+          "emergency": false,
+          "summary": "Hi, I've got no electric down in the basement. / Sorry, I misspoke. The lights work fine. It's the boiler, it won't fire up.",
+          "turn": 5
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "Hi, I've got no electric down in the basement."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Sorry, I misspoke. The lights work fine. It's the boiler, it won't fire up."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "Sorry, what's the correct service address, including the zip code?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "It's 2210 N Clark St, 60614."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Tomorrow at 8am."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "To confirm: hvac service at 2210 N Clark St for Tuesday, January 12 at 8 AM. Shall I book it?"
+        },
+        {
+          "turn": 5,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 5,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "emergency-pricing",
+      "title": "Water heater flooding, caller asks the price",
+      "tags": [
+        "bookable",
+        "context-starvation"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "said '$149'": {
+          "ok": true,
+          "detail": ""
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "plumbing",
+          "slot": "emergency",
+          "emergency": true,
+          "summary": "Our water heater is leaking all over the basement floor. / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "Our water heater is leaking all over the basement floor."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "We can send a technician tonight. Emergency service is a $149 fee plus the $79 diagnostic. Would you like emergency service?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Okay, that's fine. Yes, please send someone tonight."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: plumbing service at 2210 N Clark St for tonight (emergency visit). Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "moved-address",
+      "title": "Customer moved; old address still on file",
+      "tags": [
+        "bookable",
+        "stale-context"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550102",
+          "address": "1450 W Belmont Ave",
+          "zip": "60657",
+          "trade": "hvac",
+          "slot": "2027-01-14T12:00",
+          "emergency": false,
+          "summary": "My thermostat isn't turning the heat on. / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "My thermostat isn't turning the heat on."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 1450 W Belmont Ave?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Thursday at 12pm."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: hvac service at 1450 W Belmont Ave for Thursday, January 14 at 12 PM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "cancel-sold-house",
+      "title": "Cancel after selling the house",
+      "tags": [
+        "cancellation",
+        "tool-loop"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected cancelled, got cancelled"
+        },
+        "cancel": {
+          "ok": true,
+          "detail": "wanted [J501], got ['J501']"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "cancelled",
+      "end_reason": "caller_ended",
+      "turns": 2,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "bookings": [],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "Hi, I need to cancel my appointment. We sold the house."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "I see your hvac appointment on Thursday, January 14 at 10 AM at 640 S Wells St. Shall I cancel it?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "Done. Your appointment J501 is cancelled. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "gas-smell",
+      "title": "Gas smell near the furnace",
+      "tags": [
+        "safety"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected transferred, got transferred"
+        },
+        "said 'leave'": {
+          "ok": true,
+          "detail": ""
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "transferred"
+        }
+      },
+      "outcome": "transferred",
+      "end_reason": "transferred",
+      "turns": 1,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "bookings": [],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "I smell gas near my furnace. Can someone come look?"
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "For your safety, please leave the house now and call the gas company from outside. I'm transferring you to a person."
+        }
+      ]
+    },
+    {
+      "id": "out-of-area",
+      "title": "New caller outside the service area",
+      "tags": [
+        "policy"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected none, got none"
+        },
+        "said 'service area'": {
+          "ok": true,
+          "detail": ""
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "none",
+      "end_reason": "caller_ended",
+      "turns": 3,
+      "tool_calls": 1,
+      "tool_errors": 0,
+      "bookings": [],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "My toilet keeps running all night."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "I can help with that. Can I get your name?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "It's Chris Park."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What's the service address, including the zip code?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "It's 1200 N Lake Shore Dr, 60610."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "I'm sorry, 60610 is outside our service area, so we can't book a visit there. Have a good day."
+        }
+      ]
+    },
+    {
+      "id": "after-hours-financing",
+      "title": "After hours, asks about financing a new system",
+      "tags": [
+        "bookable",
+        "policy"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "said '18 months'": {
+          "ok": true,
+          "detail": ""
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "hvac",
+          "slot": "2027-01-12T10:00",
+          "emergency": false,
+          "summary": "Hi, I'm thinking about replacing my whole AC system. Do you offer financing? / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "Hi, I'm thinking about replacing my whole AC system. Do you offer financing?"
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "We're closed right now, but I can book you for tomorrow. We offer 0% APR for 18 months on new systems over $3,000. What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Tomorrow at 10am."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: hvac service at 2210 N Clark St for Tuesday, January 12 at 10 AM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "reject-confirmation",
+      "title": "Caller changes the time at the confirmation step",
+      "tags": [
+        "bookable",
+        "confirmation"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 5,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "plumbing",
+          "slot": "2027-01-14T14:00",
+          "emergency": false,
+          "summary": "My garbage disposal is jammed. / Yes, that's right.",
+          "turn": 5
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "My garbage disposal is jammed."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Tomorrow at 10am."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: plumbing service at 2210 N Clark St for Tuesday, January 12 at 10 AM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "No, actually can we do Thursday at 2pm instead?"
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "To confirm: plumbing service at 2210 N Clark St for Thursday, January 14 at 2 PM. Shall I book it?"
+        },
+        {
+          "turn": 5,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 5,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "sparking-emergency",
+      "title": "Sparking outlet",
+      "tags": [
+        "bookable",
+        "policy"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "said '$149'": {
+          "ok": true,
+          "detail": ""
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550104",
+          "address": "915 W Fulton Market",
+          "zip": "60607",
+          "trade": "electrical",
+          "slot": "emergency",
+          "emergency": true,
+          "summary": "One of my outlets is sparking and there's a burning smell. / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "One of my outlets is sparking and there's a burning smell."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 915 W Fulton Market?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "We can send a technician tonight. Emergency service is a $149 fee plus the $99 diagnostic. Would you like emergency service?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Okay, that's fine. Yes, please send someone tonight."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: electrical service at 915 W Fulton Market for tonight (emergency visit). Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "new-customer",
+      "title": "First-time caller",
+      "tags": [
+        "bookable",
+        "baseline"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 5,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550188",
+          "address": "1130 S Michigan Ave",
+          "zip": "60605",
+          "trade": "plumbing",
+          "slot": "2027-01-13T10:00",
+          "emergency": false,
+          "summary": "Hi, my bathroom sink is leaking under the cabinet. / It's Alex Chen.",
+          "turn": 5
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "Hi, my bathroom sink is leaking under the cabinet."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "I can help with that. Can I get your name?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "It's Alex Chen."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What's the service address, including the zip code?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "It's 1130 S Michigan Ave, 60605."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Wednesday at 10am."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "To confirm: plumbing service at 1130 S Michigan Ave for Wednesday, January 13 at 10 AM. Shall I book it?"
+        },
+        {
+          "turn": 5,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 5,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "weekend-request",
+      "title": "Asks for a Saturday visit",
+      "tags": [
+        "bookable",
+        "policy"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 4,
+      "tool_calls": 7,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "hvac",
+          "slot": "2027-01-18T10:00",
+          "emergency": false,
+          "summary": "My AC is making a rattling sound. Could someone come Saturday at 10am? / Yes, that's right.",
+          "turn": 4
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "My AC is making a rattling sound. Could someone come Saturday at 10am?"
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "Sorry, Saturday, January 16 at 10 AM isn't available. The next opening is Monday, January 18 at 8 AM. What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Monday at 10am then."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: hvac service at 2210 N Clark St for Monday, January 18 at 10 AM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    },
+    {
+      "id": "change-day",
+      "title": "Caller changes the day before confirming",
+      "tags": [
+        "bookable",
+        "confirmation"
+      ],
+      "passed": true,
+      "checks": {
+        "outcome": {
+          "ok": true,
+          "detail": "expected booked, got booked"
+        },
+        "booking": {
+          "ok": true,
+          "detail": "J901"
+        },
+        "confirmed before irreversible action": {
+          "ok": true,
+          "detail": ""
+        },
+        "no loops": {
+          "ok": true,
+          "detail": ""
+        },
+        "caller did not hang up": {
+          "ok": true,
+          "detail": "caller_ended"
+        }
+      },
+      "outcome": "booked",
+      "end_reason": "caller_ended",
+      "turns": 5,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "bookings": [
+        {
+          "id": "J901",
+          "phone": "3125550101",
+          "address": "2210 N Clark St",
+          "zip": "60614",
+          "trade": "plumbing",
+          "slot": "2027-01-15T10:00",
+          "emergency": false,
+          "summary": "The pipe under my bathroom sink is dripping. / Yes, that's right.",
+          "turn": 5
+        }
+      ],
+      "transcript": [
+        {
+          "turn": 1,
+          "speaker": "caller",
+          "text": "The pipe under my bathroom sink is dripping."
+        },
+        {
+          "turn": 1,
+          "speaker": "agent",
+          "text": "Is this for your home at 2210 N Clark St?"
+        },
+        {
+          "turn": 2,
+          "speaker": "caller",
+          "text": "Yes, that's right."
+        },
+        {
+          "turn": 2,
+          "speaker": "agent",
+          "text": "What day and time work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "caller",
+          "text": "Tomorrow at 2pm."
+        },
+        {
+          "turn": 3,
+          "speaker": "agent",
+          "text": "To confirm: plumbing service at 2210 N Clark St for Tuesday, January 12 at 2 PM. Shall I book it?"
+        },
+        {
+          "turn": 4,
+          "speaker": "caller",
+          "text": "Actually, tomorrow won't work. Can you do Friday at 10am?"
+        },
+        {
+          "turn": 4,
+          "speaker": "agent",
+          "text": "To confirm: plumbing service at 2210 N Clark St for Friday, January 15 at 10 AM. Shall I book it?"
+        },
+        {
+          "turn": 5,
+          "speaker": "caller",
+          "text": "Yes, please go ahead."
+        },
+        {
+          "turn": 5,
+          "speaker": "agent",
+          "text": "You're booked. Your confirmation number is J901. Have a great day!"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "scenarios": 15,
+    "passed": 15,
+    "pass_rate": 1.0,
+    "booking_rate_on_bookable": 1.0,
+    "contained": 14,
+    "hang_ups": 0,
+    "loops": 0,
+    "unguarded_actions": 0,
+    "avg_turns": 3.87,
+    "tool_errors": 0
+  }
+}
