@@ -1,0 +1,17 @@
+[project]
+name = "callbench"
+version = "0.1.0"
+description = "Outcome-based evals for home-services phone agents"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+readme = "README.md"
+
+[project.scripts]
+callbench = "callbench.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["callbench", "callbench.agents"]
